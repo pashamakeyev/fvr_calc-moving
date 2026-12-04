@@ -1,0 +1,10 @@
+.git/
+.vercel/
+node_modules/
+dist/
+screenshots/
+tests/
+README.md
+DESIGN-SOURCE.md
+SPEC.md
+start.command
