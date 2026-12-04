@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F5F4F2">
+  <meta name="description" content="A local moving estimate demo. Plan your route, add your belongings and see a clear cost breakdown.">
+  <title>Move Estimate · Moving calculator</title>
+  <link rel="icon" href="./assets/favicon.svg?v=logo-2" type="image/svg+xml">
+  <link rel="stylesheet" href="./vendor/leaflet/leaflet.css">
+  <script defer src="./vendor/leaflet/leaflet.js"></script>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./vendra.css?v=automatic-4">
+  <script type="module" src="./js/app.mjs?v=automatic-4"></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Move Estimate home"><img class="brand-mark" src="./assets/logo-mark.svg?v=2" alt="" width="36" height="36"><span>Move Estimate</span></a>
+      <span class="demo-tag">Demo</span>
+      <span class="header-note">Local moving calculator</span>
+    </header>
+    <main>
+      <div class="page-heading"><div><h1>Plan your move.</h1><p>Your route, your belongings. One clear estimate.</p></div><div class="local-label">Local moves <span>·</span> USD</div></div>
+      <nav class="steps" aria-label="Moving estimate steps" id="steps"></nav>
+      <div class="workspace">
+        <section class="panel main-panel" aria-labelledby="step-heading"><div id="step-content"></div><div id="step-actions" class="step-actions"></div></section>
+        <aside class="panel quote-panel" aria-label="Your moving estimate" id="quote"></aside>
+      </div>
+      <p class="page-footnote">A demonstration, with room for real-life details. No booking or payment required.</p>
+    </main>
+  </div>
+  <div id="announcement" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+  <dialog id="confirm-dialog" aria-labelledby="confirm-title" class="confirm-dialog"><form method="dialog"><h2 id="confirm-title"></h2><p id="confirm-copy" class="muted"></p><div class="dialog-actions"><button value="cancel" class="button secondary" autofocus>Keep my inventory</button><button value="confirm" class="button primary" id="confirm-action">Replace inventory</button></div></form></dialog>
+  <dialog id="request-dialog" aria-labelledby="request-title"><div class="dialog-top"><span class="demo-tag">Demo request</span><button type="button" class="icon-button" id="close-request" aria-label="Close request">×</button></div><div id="request-content"></div></dialog>
+</body>
+</html>

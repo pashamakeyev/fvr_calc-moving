@@ -1,0 +1,250 @@
+TAP version 13
+# Subtest: M01: 274 USD, 102/120 minutes
+ok 1 - M01: 274 USD, 102/120 minutes
+  ---
+  duration_ms: 1.17575
+  type: 'test'
+  ...
+# Subtest: M02: 449 USD, 197/210 minutes
+ok 2 - M02: 449 USD, 197/210 minutes
+  ---
+  duration_ms: 0.088791
+  type: 'test'
+  ...
+# Subtest: M03: 734 USD, 218/240 minutes
+ok 3 - M03: 734 USD, 218/240 minutes
+  ---
+  duration_ms: 0.068875
+  type: 'test'
+  ...
+# Subtest: M04: 379 USD, 138/150 minutes
+ok 4 - M04: 379 USD, 138/150 minutes
+  ---
+  duration_ms: 0.075417
+  type: 'test'
+  ...
+# Subtest: M05: 424 USD, 153/180 minutes
+ok 5 - M05: 424 USD, 153/180 minutes
+  ---
+  duration_ms: 0.075042
+  type: 'test'
+  ...
+# Subtest: M06: 319 USD, 134/150 minutes
+ok 6 - M06: 319 USD, 134/150 minutes
+  ---
+  duration_ms: 0.053042
+  type: 'test'
+  ...
+# Subtest: M07: 274 USD, 102/120 minutes
+ok 7 - M07: 274 USD, 102/120 minutes
+  ---
+  duration_ms: 0.049042
+  type: 'test'
+  ...
+# Subtest: M08: 274 USD, 114/120 minutes
+ok 8 - M08: 274 USD, 114/120 minutes
+  ---
+  duration_ms: 0.049792
+  type: 'test'
+  ...
+# Subtest: M09: 259 USD, 82/120 minutes
+ok 9 - M09: 259 USD, 82/120 minutes
+  ---
+  duration_ms: 0.052833
+  type: 'test'
+  ...
+# Subtest: M10: 259.15 USD, 83/120 minutes
+ok 10 - M10: 259.15 USD, 83/120 minutes
+  ---
+  duration_ms: 0.081958
+  type: 'test'
+  ...
+# Subtest: M11: 534 USD, 38/120 minutes
+ok 11 - M11: 534 USD, 38/120 minutes
+  ---
+  duration_ms: 0.058417
+  type: 'test'
+  ...
+# Subtest: M12: 319 USD, 140/150 minutes
+ok 12 - M12: 319 USD, 140/150 minutes
+  ---
+  duration_ms: 0.033709
+  type: 'test'
+  ...
+# Subtest: M13: 359 USD, 141/150 minutes
+ok 13 - M13: 359 USD, 141/150 minutes
+  ---
+  duration_ms: 0.031
+  type: 'test'
+  ...
+# Subtest: M14: 539 USD, 260/270 minutes
+ok 14 - M14: 539 USD, 260/270 minutes
+  ---
+  duration_ms: 0.025542
+  type: 'test'
+  ...
+# Subtest: M15: 666.5 USD, 181/210 minutes
+ok 15 - M15: 666.5 USD, 181/210 minutes
+  ---
+  duration_ms: 0.024667
+  type: 'test'
+  ...
+# Subtest: M16: 869 USD, 300/300 minutes
+ok 16 - M16: 869 USD, 300/300 minutes
+  ---
+  duration_ms: 0.0525
+  type: 'test'
+  ...
+# Subtest: M17: 1034 USD, 341/360 minutes
+ok 17 - M17: 1034 USD, 341/360 minutes
+  ---
+  duration_ms: 0.1235
+  type: 'test'
+  ...
+# Subtest: M22: 1342.7 USD, 480/480 minutes
+ok 18 - M22: 1342.7 USD, 480/480 minutes
+  ---
+  duration_ms: 0.037375
+  type: 'test'
+  ...
+# Subtest: M18: manual, no costs
+ok 19 - M18: manual, no costs
+  ---
+  duration_ms: 0.065542
+  type: 'test'
+  ...
+# Subtest: M19: manual, no costs
+ok 20 - M19: manual, no costs
+  ---
+  duration_ms: 0.022166
+  type: 'test'
+  ...
+# Subtest: M20: manual, no costs
+ok 21 - M20: manual, no costs
+  ---
+  duration_ms: 0.018167
+  type: 'test'
+  ...
+# Subtest: M21: manual, no costs
+ok 22 - M21: manual, no costs
+  ---
+  duration_ms: 0.018041
+  type: 'test'
+  ...
+# Subtest: M23: manual, no costs
+ok 23 - M23: manual, no costs
+  ---
+  duration_ms: 0.016042
+  type: 'test'
+  ...
+# Subtest: All reasons in fixed order: manual, no costs
+ok 24 - All reasons in fixed order: manual, no costs
+  ---
+  duration_ms: 0.025542
+  type: 'test'
+  ...
+# Subtest: M24: empty inventory is incomplete, without resources, time or costs
+ok 25 - M24: empty inventory is incomplete, without resources, time or costs
+  ---
+  duration_ms: 0.050292
+  type: 'test'
+  ...
+# Subtest: Configuration: 14 unique items, exact presets, valid counts and integer prices
+ok 26 - Configuration: 14 unique items, exact presets, valid counts and integer prices
+  ---
+  duration_ms: 0.170083
+  type: 'test'
+  ...
+# Subtest: Exact labor components, minimum, packing and disassembly not charged twice
+ok 27 - Exact labor components, minimum, packing and disassembly not charged twice
+  ---
+  duration_ms: 0.062
+  type: 'test'
+  ...
+# Subtest: Carry blocks: 50 included, 51 starts next block; endpoints independent
+ok 28 - Carry blocks: 50 included, 51 starts next block; endpoints independent
+  ---
+  duration_ms: 0.037666
+  type: 'test'
+  ...
+# Subtest: Function is deterministic and does not mutate frozen input
+ok 29 - Function is deterministic and does not mutate frozen input
+  ---
+  duration_ms: 0.090709
+  type: 'test'
+  ...
+# Subtest: Validation rejects malformed objects and missing mandatory fields
+ok 30 - Validation rejects malformed objects and missing mandatory fields
+  ---
+  duration_ms: 0.373459
+  type: 'test'
+  ...
+# Subtest: Validation: route.distanceTenthsMiles rejects empty, fractional, negative, oversized, nonfinite and coerced values
+ok 31 - Validation: route.distanceTenthsMiles rejects empty, fractional, negative, oversized, nonfinite and coerced values
+  ---
+  duration_ms: 0.083167
+  type: 'test'
+  ...
+# Subtest: Validation: route.pickup.floor rejects empty, fractional, negative, oversized, nonfinite and coerced values
+ok 32 - Validation: route.pickup.floor rejects empty, fractional, negative, oversized, nonfinite and coerced values
+  ---
+  duration_ms: 0.057959
+  type: 'test'
+  ...
+# Subtest: Validation: route.dropoff.floor rejects empty, fractional, negative, oversized, nonfinite and coerced values
+ok 33 - Validation: route.dropoff.floor rejects empty, fractional, negative, oversized, nonfinite and coerced values
+  ---
+  duration_ms: 0.060083
+  type: 'test'
+  ...
+# Subtest: Validation: route.pickup.carryFt rejects empty, fractional, negative, oversized, nonfinite and coerced values
+ok 34 - Validation: route.pickup.carryFt rejects empty, fractional, negative, oversized, nonfinite and coerced values
+  ---
+  duration_ms: 0.070333
+  type: 'test'
+  ...
+# Subtest: Validation: route.dropoff.carryFt rejects empty, fractional, negative, oversized, nonfinite and coerced values
+ok 35 - Validation: route.dropoff.carryFt rejects empty, fractional, negative, oversized, nonfinite and coerced values
+  ---
+  duration_ms: 0.063209
+  type: 'test'
+  ...
+# Subtest: Validation: inventory.medium_box rejects empty, fractional, negative, oversized, nonfinite and coerced values
+ok 36 - Validation: inventory.medium_box rejects empty, fractional, negative, oversized, nonfinite and coerced values
+  ---
+  duration_ms: 0.122
+  type: 'test'
+  ...
+# Subtest: Validation: inventory.piano rejects empty, fractional, negative, oversized, nonfinite and coerced values
+ok 37 - Validation: inventory.piano rejects empty, fractional, negative, oversized, nonfinite and coerced values
+  ---
+  duration_ms: 0.12125
+  type: 'test'
+  ...
+# Subtest: Flags must be booleans; inconsistent dependencies rejected
+ok 38 - Flags must be booleans; inconsistent dependencies rejected
+  ---
+  duration_ms: 0.095417
+  type: 'test'
+  ...
+# Subtest: Every catalog item respects its own maximum
+ok 39 - Every catalog item respects its own maximum
+  ---
+  duration_ms: 0.197917
+  type: 'test'
+  ...
+# Subtest: UI parsing validates the entire string and preserves temporary invalid input
+ok 40 - UI parsing validates the entire string and preserves temporary invalid input
+  ---
+  duration_ms: 0.13225
+  type: 'test'
+  ...
+1..40
+# tests 40
+# suites 0
+# pass 40
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 56.165458

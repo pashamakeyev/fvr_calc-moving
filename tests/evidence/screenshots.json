@@ -1,0 +1,62 @@
+[
+  {
+    "file": "route-desktop.png",
+    "width": 2880,
+    "height": 3120,
+    "bytes": 395789
+  },
+  {
+    "file": "route-mobile.png",
+    "width": 780,
+    "height": 2000,
+    "bytes": 139504
+  },
+  {
+    "file": "estimate-desktop.png",
+    "width": 2880,
+    "height": 2980,
+    "bytes": 404429
+  },
+  {
+    "file": "estimate-mobile.png",
+    "width": 780,
+    "height": 2400,
+    "bytes": 157495
+  },
+  {
+    "file": "manual-desktop.png",
+    "width": 2880,
+    "height": 2980,
+    "bytes": 428013
+  },
+  {
+    "file": "manual-mobile.png",
+    "width": 780,
+    "height": 2400,
+    "bytes": 190223
+  },
+  {
+    "file": "inventory-desktop.png",
+    "width": 2880,
+    "height": 2200,
+    "bytes": 283314
+  },
+  {
+    "file": "inventory-mobile.png",
+    "width": 780,
+    "height": 2000,
+    "bytes": 126051
+  },
+  {
+    "file": "services-desktop.png",
+    "width": 2880,
+    "height": 2200,
+    "bytes": 351949
+  },
+  {
+    "file": "request-mobile.png",
+    "width": 780,
+    "height": 2000,
+    "bytes": 129897
+  }
+]

@@ -1,0 +1,322 @@
+[
+  {
+    "label": "Route 100% 320",
+    "width": 320,
+    "client": 305,
+    "scroll": 305,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Route 100% 390",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Route 100% 768",
+    "width": 768,
+    "client": 753,
+    "scroll": 753,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Route 100% 1024",
+    "width": 1024,
+    "client": 1009,
+    "scroll": 1009,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Route 100% 1440",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Route 200% 320",
+    "width": 320,
+    "client": 305,
+    "scroll": 305,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Route 200% 390",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Route 200% 768",
+    "width": 768,
+    "client": 753,
+    "scroll": 753,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Route 200% 1024",
+    "width": 1024,
+    "client": 1009,
+    "scroll": 1009,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Route 200% 1440",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Inventory 100% 320",
+    "width": 320,
+    "client": 305,
+    "scroll": 305,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Inventory 100% 390",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Inventory 100% 768",
+    "width": 768,
+    "client": 753,
+    "scroll": 753,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Inventory 100% 1024",
+    "width": 1024,
+    "client": 1009,
+    "scroll": 1009,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Inventory 100% 1440",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Inventory 200% 320",
+    "width": 320,
+    "client": 305,
+    "scroll": 305,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Inventory 200% 390",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Inventory 200% 768",
+    "width": 768,
+    "client": 753,
+    "scroll": 753,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Inventory 200% 1024",
+    "width": 1024,
+    "client": 1009,
+    "scroll": 1009,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Inventory 200% 1440",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Services 100% 320",
+    "width": 320,
+    "client": 305,
+    "scroll": 305,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Services 100% 390",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Services 100% 768",
+    "width": 768,
+    "client": 753,
+    "scroll": 753,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Services 100% 1024",
+    "width": 1024,
+    "client": 1009,
+    "scroll": 1009,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Services 100% 1440",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Services 200% 320",
+    "width": 320,
+    "client": 305,
+    "scroll": 305,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Services 200% 390",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Services 200% 768",
+    "width": 768,
+    "client": 753,
+    "scroll": 753,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Services 200% 1024",
+    "width": 1024,
+    "client": 1009,
+    "scroll": 1009,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Services 200% 1440",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Estimate 100% 320",
+    "width": 320,
+    "client": 305,
+    "scroll": 305,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Estimate 100% 390",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Estimate 100% 768",
+    "width": 768,
+    "client": 753,
+    "scroll": 753,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Estimate 100% 1024",
+    "width": 1024,
+    "client": 1009,
+    "scroll": 1009,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Estimate 100% 1440",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Estimate 200% 320",
+    "width": 320,
+    "client": 305,
+    "scroll": 305,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Estimate 200% 390",
+    "width": 390,
+    "client": 375,
+    "scroll": 375,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Estimate 200% 768",
+    "width": 768,
+    "client": 753,
+    "scroll": 753,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Estimate 200% 1024",
+    "width": 1024,
+    "client": 1009,
+    "scroll": 1009,
+    "internal": [],
+    "pass": true
+  },
+  {
+    "label": "Estimate 200% 1440",
+    "width": 1440,
+    "client": 1425,
+    "scroll": 1425,
+    "internal": [],
+    "pass": true
+  }
+]

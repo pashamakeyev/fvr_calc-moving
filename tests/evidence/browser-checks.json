@@ -1,0 +1,792 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Europe/Samara",
+  "checks": [
+    {
+      "name": "0.1 mi gives $259.15",
+      "pass": true
+    },
+    {
+      "name": "stairs on both ends give $319",
+      "pass": true
+    },
+    {
+      "name": "elevators restore $274",
+      "pass": true
+    },
+    {
+      "name": "ground floor disables and clears elevator",
+      "pass": true
+    },
+    {
+      "name": "heading receives focus after Continue",
+      "pass": true
+    },
+    {
+      "name": "Studio starts selected",
+      "pass": true
+    },
+    {
+      "name": "same unmodified preset needs no confirmation",
+      "pass": true
+    },
+    {
+      "name": "empty quantity hides price and stays empty",
+      "pass": true
+    },
+    {
+      "name": "quantity error blocks Continue and focuses field",
+      "pass": true
+    },
+    {
+      "name": "manual edit marks Custom inventory",
+      "pass": true
+    },
+    {
+      "name": "replacement opens confirmation",
+      "pass": true
+    },
+    {
+      "name": "cancel preserves quantity",
+      "pass": true
+    },
+    {
+      "name": "preset replaces instead of adding, $449",
+      "pass": true
+    },
+    {
+      "name": "2 bedroom preset $734",
+      "pass": true
+    },
+    {
+      "name": "Escape cancels clear and restores focus",
+      "pass": true
+    },
+    {
+      "name": "clear removes price and disables Continue",
+      "pass": true
+    },
+    {
+      "name": "heavy item selects 4 crew and $534; plus is disabled at max",
+      "pass": true
+    },
+    {
+      "name": "minus disabled at zero",
+      "pass": true
+    },
+    {
+      "name": "invalid quantity -1 hides estimate",
+      "pass": true
+    },
+    {
+      "name": "invalid quantity 1.5 hides estimate",
+      "pass": true
+    },
+    {
+      "name": "invalid quantity 201 hides estimate",
+      "pass": true
+    },
+    {
+      "name": "invalid quantity Infinity hides estimate",
+      "pass": true
+    },
+    {
+      "name": "Studio packing $379",
+      "pass": true
+    },
+    {
+      "name": "Studio packing and disassembly $424",
+      "pass": true
+    },
+    {
+      "name": "removing last eligible item resets and disables disassembly",
+      "pass": true
+    },
+    {
+      "name": "re-adding eligible item enables service without selecting it",
+      "pass": true
+    },
+    {
+      "name": "Estimate keeps $424 and offers preview",
+      "pass": true
+    },
+    {
+      "name": "Edit route preserves distance",
+      "pass": true
+    },
+    {
+      "name": "request dialog opens with name focus",
+      "pass": true
+    },
+    {
+      "name": "empty name prevents preview",
+      "pass": true
+    },
+    {
+      "name": "native invalid email blocks preview",
+      "pass": true
+    },
+    {
+      "name": "whitespace name blocks preview",
+      "pass": true
+    },
+    {
+      "name": "safe contact rendering with current price",
+      "pass": true
+    },
+    {
+      "name": "preview sends no network request",
+      "pass": true
+    },
+    {
+      "name": "storage and URL contain no contacts",
+      "pass": true
+    },
+    {
+      "name": "Edit contacts retains values within dialog",
+      "pass": true
+    },
+    {
+      "name": "Escape clears contacts and returns focus",
+      "pass": true
+    },
+    {
+      "name": "reopened request is blank",
+      "pass": true
+    },
+    {
+      "name": "reload resets full Studio example $274",
+      "pass": true
+    },
+    {
+      "name": "unvisited Inventory cannot be skipped",
+      "pass": true
+    },
+    {
+      "name": "literal invalid field stays invalid",
+      "pass": true
+    },
+    {
+      "name": "heavy stairs hide all costs",
+      "pass": true
+    },
+    {
+      "name": "manual result offers custom preview",
+      "pass": true
+    },
+    {
+      "name": "manual request shows reasons and no currency amounts",
+      "pass": true
+    },
+    {
+      "name": "Route 320 no horizontal overflow",
+      "pass": false
+    },
+    {
+      "name": "Route 320 final no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Route 390 final no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Route 768 final no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Route 1024 final no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Route 1440 final no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "mobile breakdown starts collapsed",
+      "pass": true
+    },
+    {
+      "name": "mobile View breakdown expands content",
+      "pass": true
+    },
+    {
+      "name": "input recalculation keeps focus",
+      "pass": true
+    },
+    {
+      "name": "Inventory 320 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Inventory 390 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Inventory 768 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Inventory 1024 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Inventory 1440 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Inventory 200% 320 no horizontal overflow",
+      "pass": false
+    },
+    {
+      "name": "Route loaded 320 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Route loaded 390 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Route loaded 768 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Route loaded 1024 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Route loaded 1440 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Route 200% 320 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Route 200% 390 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Route 200% 768 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Route 200% 1024 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Route 200% 1440 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Inventory 200% final 320 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Inventory 200% final 390 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Inventory 200% final 768 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Inventory 200% final 1024 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Inventory 200% final 1440 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Services 100% 320 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Services 100% 390 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Services 100% 768 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Services 100% 1024 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Services 100% 1440 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Services 200% 320 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Services 200% 390 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Services 200% 768 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Services 200% 1024 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Services 200% 1440 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Estimate 100% 320 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Estimate 100% 390 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Estimate 100% 768 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Estimate 100% 1024 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Estimate 100% 1440 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Estimate 200% 320 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Estimate 200% 390 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Estimate 200% 768 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Estimate 200% 1024 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Estimate 200% 1440 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "Continue recovers a hidden invalid field by opening its step",
+      "pass": true
+    },
+    {
+      "name": "primary hover uses specified yellow",
+      "pass": false
+    },
+    {
+      "name": "primary hover final specified yellow",
+      "pass": true
+    },
+    {
+      "name": "Shift+Tab reaches Close inside dialog",
+      "pass": true
+    },
+    {
+      "name": "dialog traps keyboard focus",
+      "pass": false
+    },
+    {
+      "name": "name maximum enforced",
+      "pass": true
+    },
+    {
+      "name": "dialog Shift+Tab wraps from first to last control",
+      "pass": true
+    },
+    {
+      "name": "dialog Tab wraps from last to Close",
+      "pass": true
+    },
+    {
+      "name": "email longer than 254 prevents preview",
+      "pass": true
+    },
+    {
+      "name": "254 character valid email allowed",
+      "pass": true
+    },
+    {
+      "name": "long-email dialog 100% 320 fits",
+      "pass": true
+    },
+    {
+      "name": "long-email dialog 100% 390 fits",
+      "pass": true
+    },
+    {
+      "name": "long-email dialog 100% 768 fits",
+      "pass": true
+    },
+    {
+      "name": "long-email dialog 100% 1024 fits",
+      "pass": true
+    },
+    {
+      "name": "long-email dialog 100% 1440 fits",
+      "pass": true
+    },
+    {
+      "name": "long-email dialog 200% 320 fits",
+      "pass": false
+    },
+    {
+      "name": "long-email expanded dialog final 100% 320 fits",
+      "pass": true
+    },
+    {
+      "name": "long-email expanded dialog final 100% 390 fits",
+      "pass": true
+    },
+    {
+      "name": "long-email expanded dialog final 100% 768 fits",
+      "pass": true
+    },
+    {
+      "name": "long-email expanded dialog final 100% 1024 fits",
+      "pass": true
+    },
+    {
+      "name": "long-email expanded dialog final 100% 1440 fits",
+      "pass": true
+    },
+    {
+      "name": "long-email expanded dialog final 200% 320 fits",
+      "pass": true
+    },
+    {
+      "name": "long-email expanded dialog final 200% 390 fits",
+      "pass": true
+    },
+    {
+      "name": "long-email expanded dialog final 200% 768 fits",
+      "pass": true
+    },
+    {
+      "name": "long-email expanded dialog final 200% 1024 fits",
+      "pass": true
+    },
+    {
+      "name": "long-email expanded dialog final 200% 1440 fits",
+      "pass": true
+    },
+    {
+      "name": "reduced motion disables transitions",
+      "pass": true
+    },
+    {
+      "name": "Route 100% 320 final layout",
+      "pass": true
+    },
+    {
+      "name": "Route 100% 390 final layout",
+      "pass": true
+    },
+    {
+      "name": "Route 100% 768 final layout",
+      "pass": true
+    },
+    {
+      "name": "Route 100% 1024 final layout",
+      "pass": true
+    },
+    {
+      "name": "Route 100% 1440 final layout",
+      "pass": true
+    },
+    {
+      "name": "Route 200% 320 final layout",
+      "pass": true
+    },
+    {
+      "name": "Route 200% 390 final layout",
+      "pass": true
+    },
+    {
+      "name": "Route 200% 768 final layout",
+      "pass": true
+    },
+    {
+      "name": "Route 200% 1024 final layout",
+      "pass": true
+    },
+    {
+      "name": "Route 200% 1440 final layout",
+      "pass": true
+    },
+    {
+      "name": "Inventory 100% 320 final layout",
+      "pass": true
+    },
+    {
+      "name": "Inventory 100% 390 final layout",
+      "pass": true
+    },
+    {
+      "name": "Inventory 100% 768 final layout",
+      "pass": true
+    },
+    {
+      "name": "Inventory 100% 1024 final layout",
+      "pass": true
+    },
+    {
+      "name": "Inventory 100% 1440 final layout",
+      "pass": true
+    },
+    {
+      "name": "Inventory 200% 320 final layout",
+      "pass": true
+    },
+    {
+      "name": "Inventory 200% 390 final layout",
+      "pass": false
+    },
+    {
+      "name": "Route 100% 320 final layout",
+      "pass": true
+    },
+    {
+      "name": "Route 100% 390 final layout",
+      "pass": true
+    },
+    {
+      "name": "Route 100% 768 final layout",
+      "pass": true
+    },
+    {
+      "name": "Route 100% 1024 final layout",
+      "pass": true
+    },
+    {
+      "name": "Route 100% 1440 final layout",
+      "pass": true
+    },
+    {
+      "name": "Route 200% 320 final layout",
+      "pass": true
+    },
+    {
+      "name": "Route 200% 390 final layout",
+      "pass": true
+    },
+    {
+      "name": "Route 200% 768 final layout",
+      "pass": true
+    },
+    {
+      "name": "Route 200% 1024 final layout",
+      "pass": true
+    },
+    {
+      "name": "Route 200% 1440 final layout",
+      "pass": true
+    },
+    {
+      "name": "Inventory 100% 320 final layout",
+      "pass": true
+    },
+    {
+      "name": "Inventory 100% 390 final layout",
+      "pass": true
+    },
+    {
+      "name": "Inventory 100% 768 final layout",
+      "pass": true
+    },
+    {
+      "name": "Inventory 100% 1024 final layout",
+      "pass": true
+    },
+    {
+      "name": "Inventory 100% 1440 final layout",
+      "pass": true
+    },
+    {
+      "name": "Inventory 200% 320 final layout",
+      "pass": true
+    },
+    {
+      "name": "Inventory 200% 390 final layout",
+      "pass": true
+    },
+    {
+      "name": "Inventory 200% 768 final layout",
+      "pass": true
+    },
+    {
+      "name": "Inventory 200% 1024 final layout",
+      "pass": true
+    },
+    {
+      "name": "Inventory 200% 1440 final layout",
+      "pass": true
+    },
+    {
+      "name": "Services 100% 320 final layout",
+      "pass": true
+    },
+    {
+      "name": "Services 100% 390 final layout",
+      "pass": true
+    },
+    {
+      "name": "Services 100% 768 final layout",
+      "pass": true
+    },
+    {
+      "name": "Services 100% 1024 final layout",
+      "pass": true
+    },
+    {
+      "name": "Services 100% 1440 final layout",
+      "pass": true
+    },
+    {
+      "name": "Services 200% 320 final layout",
+      "pass": true
+    },
+    {
+      "name": "Services 200% 390 final layout",
+      "pass": true
+    },
+    {
+      "name": "Services 200% 768 final layout",
+      "pass": true
+    },
+    {
+      "name": "Services 200% 1024 final layout",
+      "pass": true
+    },
+    {
+      "name": "Services 200% 1440 final layout",
+      "pass": true
+    },
+    {
+      "name": "Estimate 100% 320 final layout",
+      "pass": true
+    },
+    {
+      "name": "Estimate 100% 390 final layout",
+      "pass": true
+    },
+    {
+      "name": "Estimate 100% 768 final layout",
+      "pass": true
+    },
+    {
+      "name": "Estimate 100% 1024 final layout",
+      "pass": true
+    },
+    {
+      "name": "Estimate 100% 1440 final layout",
+      "pass": true
+    },
+    {
+      "name": "Estimate 200% 320 final layout",
+      "pass": true
+    },
+    {
+      "name": "Estimate 200% 390 final layout",
+      "pass": true
+    },
+    {
+      "name": "Estimate 200% 768 final layout",
+      "pass": true
+    },
+    {
+      "name": "Estimate 200% 1024 final layout",
+      "pass": true
+    },
+    {
+      "name": "Estimate 200% 1440 final layout",
+      "pass": true
+    },
+    {
+      "name": "pressed button uses specified yellow",
+      "pass": true
+    },
+    {
+      "name": "keyboard focus visible and dark",
+      "pass": true
+    },
+    {
+      "name": "all volume and duration reasons shown, no old price",
+      "pass": true
+    },
+    {
+      "name": "final custom request has two reasons, no money and no request",
+      "pass": true
+    },
+    {
+      "name": "manual to estimated restores $274 and removes reasons",
+      "pass": true
+    },
+    {
+      "name": "carry distances update expected time without forced price increase",
+      "pass": true
+    },
+    {
+      "name": "carry out of range hides price",
+      "pass": true
+    },
+    {
+      "name": "fractional floor hides price",
+      "pass": true
+    },
+    {
+      "name": "raw numeric text survives rerender without HTML injection",
+      "pass": true
+    },
+    {
+      "name": "specified primary, input and panel tokens match",
+      "pass": true
+    },
+    {
+      "name": "final disassembly reset is visible",
+      "pass": true
+    },
+    {
+      "name": "reset notice clears when eligible furniture returns",
+      "pass": true
+    },
+    {
+      "name": "heavy item context survives invalid route",
+      "pass": true
+    },
+    {
+      "name": "final ordinary path still totals $424",
+      "pass": true
+    },
+    {
+      "name": "final ordinary preview matches quote and does not send",
+      "pass": true
+    },
+    {
+      "name": "runtime has no external resources, console errors or saved contacts",
+      "pass": true
+    },
+    {
+      "name": "all regular text contrast samples exceed 4.5:1",
+      "pass": true
+    },
+    {
+      "name": "Clear inventory preserves a nondefault route and independent access",
+      "pass": true
+    }
+  ],
+  "initialFailureNotes": "Initial failures and a hover-transition sampling issue are retained in this history; see acceptance.md for fixes and passing follow-up checks.",
+  "finalMatrixPassed": true
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "width": 320,
+    "scale": 100,
+    "hidden": false,
+    "left": 29,
+    "right": 276,
+    "scroll": 305,
+    "client": 305,
+    "pass": true
+  },
+  {
+    "width": 320,
+    "scale": 200,
+    "hidden": false,
+    "left": 29,
+    "right": 276,
+    "scroll": 305,
+    "client": 305,
+    "pass": true
+  },
+  {
+    "width": 390,
+    "scale": 100,
+    "hidden": false,
+    "left": 29,
+    "right": 346,
+    "scroll": 375,
+    "client": 375,
+    "pass": true
+  },
+  {
+    "width": 390,
+    "scale": 200,
+    "hidden": false,
+    "left": 29,
+    "right": 346,
+    "scroll": 375,
+    "client": 375,
+    "pass": true
+  },
+  {
+    "width": 1079,
+    "scale": 100,
+    "hidden": false,
+    "left": 57,
+    "right": 651,
+    "scroll": 1064,
+    "client": 1064,
+    "pass": true
+  },
+  {
+    "width": 1079,
+    "scale": 200,
+    "hidden": false,
+    "left": 57,
+    "right": 651,
+    "scroll": 1064,
+    "client": 1064,
+    "pass": true
+  },
+  {
+    "width": 1440,
+    "scale": 100,
+    "hidden": false,
+    "left": 169.5,
+    "right": 899.5,
+    "scroll": 1425,
+    "client": 1425,
+    "pass": true
+  },
+  {
+    "width": 1440,
+    "scale": 200,
+    "hidden": false,
+    "left": 169.5,
+    "right": 899.5,
+    "scroll": 1425,
+    "client": 1425,
+    "pass": true
+  }
+]

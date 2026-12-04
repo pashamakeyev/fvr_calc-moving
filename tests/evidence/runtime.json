@@ -1,0 +1,48 @@
+{
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "resources": [
+    {
+      "url": "http://127.0.0.1:4174/styles.css",
+      "type": "link",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:4174/js/app.mjs",
+      "type": "script",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:4174/js/config.mjs",
+      "type": "script",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:4174/js/pricing.mjs",
+      "type": "script",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:4174/js/icons.mjs",
+      "type": "script",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/truck.svg",
+      "type": "img",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:4174/assets/favicon.svg",
+      "type": "other",
+      "status": 200
+    }
+  ],
+  "externalResources": 0,
+  "localStorageKeys": 0,
+  "sessionStorageKeys": 0,
+  "cookiesEmpty": true,
+  "url": "http://127.0.0.1:4174/",
+  "openDialogs": 0,
+  "contactInputs": 0,
+  "console": []
+}

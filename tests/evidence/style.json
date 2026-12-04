@@ -1,0 +1,69 @@
+{
+  "computed": {
+    "page": "rgb(245, 244, 242)",
+    "font": "\"Helvetica Neue\", Arial, sans-serif",
+    "h1": "32px",
+    "sectionHeading": "24px",
+    "body": "16px",
+    "primary": {
+      "background": "rgb(252, 224, 0)",
+      "color": "rgb(33, 32, 31)",
+      "minHeight": "56px",
+      "radius": "16px"
+    },
+    "input": {
+      "background": "rgb(240, 239, 236)",
+      "height": "56px",
+      "radius": "16px"
+    },
+    "panel": {
+      "background": "rgb(255, 255, 255)",
+      "radius": "24px",
+      "padding": "24px"
+    },
+    "price": "48px",
+    "secondary": "rgb(107, 105, 102)",
+    "error": "rgb(180, 35, 24)",
+    "quoteWidth": 360
+  },
+  "pressed": {
+    "background": "rgb(229, 203, 0)",
+    "outline": "2px",
+    "outlineColor": "rgb(33, 32, 31)",
+    "active": true
+  },
+  "hover": "rgb(242, 214, 0)",
+  "reducedMotionVerified": true,
+  "contrastPairs": [
+    {
+      "label": "secondary on white",
+      "foreground": "#6B6966",
+      "background": "#FFFFFF",
+      "ratio": 5.472096087088251
+    },
+    {
+      "label": "secondary on page",
+      "foreground": "#6B6966",
+      "background": "#F5F4F2",
+      "ratio": 4.978286289760776
+    },
+    {
+      "label": "secondary on input",
+      "foreground": "#6B6966",
+      "background": "#F0EFEC",
+      "ratio": 4.758868176064131
+    },
+    {
+      "label": "primary button",
+      "foreground": "#21201F",
+      "background": "#FCE000",
+      "ratio": 12.239079569396877
+    },
+    {
+      "label": "error on input",
+      "foreground": "#B42318",
+      "background": "#F0EFEC",
+      "ratio": 5.717401956217855
+    }
+  ]
+}
